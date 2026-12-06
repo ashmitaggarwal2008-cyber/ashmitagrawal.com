@@ -1,0 +1,371 @@
+{
+  "site": {
+    "url": "https://ashmitagrawal.com",
+    "name": "Ashmit Agrawal",
+    "firstName": "Ashmit",
+    "lastName": "Agrawal",
+    "alternateNames": [
+      "Ashmit Aggarwal",
+      "Ashmit Agarwal",
+      "Ashmit Aggrawal",
+      "Ashmit Agarwala",
+      "Ashmit Agrawala"
+    ],
+    "role": "Founder of Findable · Product & Growth",
+    "company": "Findable",
+    "companyUrl": "https://www.findable.in",
+    "companyLogo": "assets/findable-logo.webp",
+    "companySameAs": [
+      "https://maps.google.com/?cid=4170423698882410756",
+      "https://www.instagram.com/findable.in/",
+      "https://www.linkedin.com/company/findable-in/"
+    ],
+    "location": "Delhi, India",
+    "country": "IN",
+    "title": "Ashmit Agrawal — Founder of Findable · Product & Growth",
+    "description": "Ashmit Agrawal is the 18-year-old founder of Findable, which helps local businesses in India earn genuine Google reviews. Projects, experience and contact.",
+    "shareLine": "18-year-old founder of Findable. I turn happy customers into the reason a local business gets found.",
+    "email": "ashmit@ashmitagrawal.com",
+    "photo": "assets/ashmit-agrawal.webp",
+    "knowsAbout": [
+      "Local SEO",
+      "Product strategy",
+      "Growth marketing",
+      "Performance marketing",
+      "Prompt engineering",
+      "Business development",
+      "Community management",
+      "Content writing"
+    ]
+  },
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ashmit1807"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ashmit_agrawal_18"
+    }
+  ],
+  "hero": {
+    "query": "ashmit agrawal",
+    "tagline": "18-year-old founder of Findable. I turn happy customers into the reason a local business *gets found*.",
+    "dive": "Found me. Now *zoom in*.",
+    "meta": [
+      [
+        "ROLE",
+        "Founder · Product & Growth"
+      ],
+      [
+        "BUILDING",
+        "Findable"
+      ],
+      [
+        "BASED",
+        "Delhi, India"
+      ]
+    ]
+  },
+  "band": [
+    "FOUNDER",
+    "PRODUCT",
+    "GROWTH",
+    "LOCAL SEO"
+  ],
+  "about": {
+    "label": "SUBJECT LOCATED",
+    "heading": "I spot the problem. Then I build the fix.",
+    "bio": [
+      "I'm Ashmit Agrawal, an 18-year-old founder from Delhi and the person behind *Findable*.",
+      "I notice when something is broken, work out what the fix should be, and keep pushing until it's live and people are using it."
+    ],
+    "stats": [
+      {
+        "value": 18,
+        "label": "years old"
+      },
+      {
+        "value": 1,
+        "label": "live product, built and shipped"
+      },
+      {
+        "value": 4,
+        "label": "internships so far"
+      }
+    ]
+  },
+  "story": {
+    "label": "WHERE FINDABLE CAME FROM",
+    "sticker": [
+      "FREE COKE",
+      "for a ★★★★★ review"
+    ],
+    "lines": [
+      "A famous restaurant offered me a *free Coke* for a five-star review.",
+      "It made me wonder how many of their reviews were real.",
+      "So I built a way for happy customers to say it themselves. *Honestly.*"
+    ]
+  },
+  "demo": {
+    "label": "THE PRODUCT",
+    "heading": "How Findable works",
+    "intro": "Findable helps local businesses in India, like clinics, cafés and salons, become the first choice on Google. It is for owners who have happy customers but few reviews.",
+    "steps": [
+      {
+        "title": "Rate",
+        "text": "A customer scans the QR code at the counter and taps a star rating. No app, no login.",
+        "at": 0
+      },
+      {
+        "title": "Tap",
+        "text": "They pick what they tried and what stood out. It takes about 30 seconds.",
+        "at": 1.8
+      },
+      {
+        "title": "Draft",
+        "text": "Findable writes a genuine review from their answers, in English or Hinglish. They can change any word.",
+        "at": 6.8
+      },
+      {
+        "title": "Post",
+        "text": "One tap copies it and opens Google. Real customer, real experience, within Google's rules.",
+        "at": 15.0
+      }
+    ],
+    "cta": "Visit findable.in",
+    "url": "https://www.findable.in",
+    "note": "Live now with a free trial, then ₹1,999 a month.",
+    "price": 1999,
+    "currency": "INR",
+    "poster": "assets/findable-demo.webp",
+    "videoAlt": "The Findable review page a customer sees after scanning the QR code"
+  },
+  "projects": [
+    {
+      "title": "Findable",
+      "kind": "Founder · Live product",
+      "description": "The app was the easy part. The review prompt wasn't. I got stuck around version 56, and every version had five or six changes, all to make a review sound like a customer wrote it, in English or in Hinglish.",
+      "tags": [
+        "Product",
+        "Local SEO",
+        "AI prompting",
+        "Payments"
+      ],
+      "color": "lime",
+      "art": "radar",
+      "image": "assets/findable-logo.webp",
+      "imageAlt": "Findable logo: a white letter F with an upward arrow",
+      "imageFit": "contain",
+      "url": "https://www.findable.in",
+      "cta": "Visit findable.in"
+    },
+    {
+      "title": "Techyatra",
+      "kind": "First venture · Class 11",
+      "description": "My first online store. I tested 10 Meta ads on ₹1,785: 539K+ impressions, 433K+ reach and 217 conversations at a ₹3.31 CPM. First sales, a small profit, and a hard lesson in returns and cash on delivery.",
+      "tags": [
+        "Shopify",
+        "Meta Ads",
+        "Dropshipping"
+      ],
+      "color": "coral",
+      "art": "bars"
+    },
+    {
+      "title": "The Illusion of Attention",
+      "kind": "Independent research",
+      "description": "A study of the gap between how focused students think they are and how they actually study. 223 responses collected, 219 analysed, read through metacognition and cognitive bias.",
+      "tags": [
+        "Survey design",
+        "Research",
+        "Psychology"
+      ],
+      "color": "blue",
+      "art": "orbit"
+    },
+    {
+      "title": "Your project",
+      "kind": "Loading…",
+      "description": "This slot is open. If you are building something ambitious and need someone who thinks in product and growth, let's talk.",
+      "tags": [],
+      "color": "paper",
+      "art": "open",
+      "open": true,
+      "url": "#contact",
+      "cta": "Claim the slot"
+    }
+  ],
+  "shout": "Find me",
+  "journey": [
+    {
+      "when": "CLASS 11",
+      "title": "My first store",
+      "text": "In Class 11 I opened a Shopify store called Techyatra and ran the Meta ads myself. Reaching 433K people was cheap. Then I found out what returns and cash on delivery do to a profit."
+    },
+    {
+      "when": "2025",
+      "title": "Three internships",
+      "text": "Three internships in one summer while still in school: writing for CollegeTips.in, fundraising for Hamari Pahchan, and campaign work for Kshitiksha Foundation with a team I never met in person."
+    },
+    {
+      "when": "THE SPARK",
+      "title": "The free Coke",
+      "text": "A restaurant offered us a free Coke for a five-star review. We had just finished eating and nobody wanted it. We took it anyway. After that I couldn't trust their rating, or anyone's."
+    },
+    {
+      "when": "THE BUILD",
+      "title": "Building Findable",
+      "text": "Three to four months from the idea to a live product taking payments, built around classes."
+    },
+    {
+      "when": "NOW",
+      "title": "Founder, marketer, student",
+      "text": "Growing Findable, studying at Sri Aurobindo College, University of Delhi, and running growth marketing at Divergent Classes: 26,000+ WhatsApp messages sent so far."
+    },
+    {
+      "when": "NEXT",
+      "title": "What's next",
+      "text": "Looking for ambitious teams and problems worth owning.",
+      "next": true
+    }
+  ],
+  "record": {
+    "label": "TRACK RECORD",
+    "heading": "Experience & education",
+    "experience": [
+      {
+        "role": "Founder",
+        "org": "Findable",
+        "when": "Present",
+        "text": "Took a product from idea to live and paid: research, product design, AI review engine, pricing and launch.",
+        "url": "https://www.findable.in"
+      },
+      {
+        "role": "Digital & Growth Marketing Intern",
+        "org": "Divergent Classes",
+        "when": "Present",
+        "text": "36+ WhatsApp campaigns so far, with a *31.5% click-to-open rate* and a *20.1% reply rate*. I shape the marketing and discount strategy and run the blog end to end."
+      },
+      {
+        "role": "Social Entrepreneurship Intern",
+        "org": "Hamari Pahchan",
+        "when": "Jun – Jul 2025",
+        "text": "Fundraising, outreach campaigns and social media awareness drives."
+      },
+      {
+        "role": "Content Writing Intern",
+        "org": "CollegeTips.in",
+        "when": "Jun – Jul 2025",
+        "text": "Research-led content for digital campaigns aimed at students."
+      },
+      {
+        "role": "Content & Marketing Intern",
+        "org": "Kshitiksha Foundation",
+        "when": "May – Jun 2025",
+        "text": "Campaign content, digital marketing and outreach with a remote team."
+      }
+    ],
+    "education": [
+      {
+        "title": "Sri Aurobindo College, University of Delhi",
+        "when": "First year",
+        "text": "Undergraduate degree, in progress.",
+        "schema": {
+          "@type": "CollegeOrUniversity",
+          "url": "https://www.aurobindo.du.ac.in/",
+          "sameAs": "https://en.wikipedia.org/wiki/Sri_Aurobindo_College",
+          "parentOrganization": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Delhi",
+            "url": "https://www.du.ac.in/",
+            "sameAs": "https://en.wikipedia.org/wiki/University_of_Delhi"
+          }
+        }
+      },
+      {
+        "title": "AI Career Launchpad",
+        "when": "In progress",
+        "text": "NxtGenSchool with Shaheed Sukhdev College of Business Studies (SSCBS): AI tools, marketing, sales and startup thinking."
+      },
+      {
+        "title": "Lancers Convent School",
+        "when": "Schooling",
+        "text": "Completed Class 12. Ran my first online store and three internships alongside school."
+      },
+      {
+        "title": "Leadership & negotiation",
+        "when": "Courses",
+        "text": "Audited HarvardX “Exercising Leadership: Foundational Principles” and University of Michigan “Successful Negotiation”."
+      }
+    ]
+  },
+  "services": [
+    {
+      "title": "Product thinking",
+      "text": "Findable went from a doubt about one restaurant's stars to a live, paid product in three to four months."
+    },
+    {
+      "title": "Growth marketing",
+      "text": "10 Meta ads tested on ₹1,785 for my own store. At Divergent Classes, my WhatsApp campaigns have drawn 3,750+ clicks so far, at a 15.5% click-through rate."
+    },
+    {
+      "title": "Local SEO",
+      "text": "What Findable is built on: how a business gets found on Google and why customers pick it."
+    },
+    {
+      "title": "AI workflows",
+      "text": "Taught an AI to write reviews in English and Hinglish that read like a real customer wrote them."
+    },
+    {
+      "title": "Business development",
+      "text": "Fundraising and outreach for Hamari Pahchan and Kshitiksha Foundation, started from zero."
+    }
+  ],
+  "stack": [
+    "Claude",
+    "Supabase",
+    "Vercel",
+    "Razorpay",
+    "Google Search Console",
+    "Google Cloud",
+    "Serper",
+    "Shopify",
+    "Meta Ads",
+    "WhatsApp Marketing"
+  ],
+  "faq": [
+    {
+      "q": "Who is Ashmit Agrawal?",
+      "a": "Ashmit Agrawal is an 18-year-old founder from Delhi, India. He founded Findable, a product that helps local businesses earn genuine Google reviews, and works in growth marketing while studying at Sri Aurobindo College, University of Delhi."
+    },
+    {
+      "q": "What is Findable?",
+      "a": "Findable helps local businesses in India, such as clinics, cafés and salons, become the first choice on Google. Customers scan a QR code, pick what they liked about their visit, and Findable drafts a genuine review they can edit and post on Google in a few taps."
+    },
+    {
+      "q": "Why did Ashmit Agrawal start Findable?",
+      "a": "He saw a restaurant offering free drinks in exchange for five-star reviews, which made him doubt its ratings. Findable is his answer: an easy, honest way for real customers to share real experiences, within Google's rules."
+    },
+    {
+      "q": "What is Ashmit Agrawal good at?",
+      "a": "Product thinking, growth and performance marketing, local SEO, AI workflows and business development. He has run his own online store, tested paid ads, carried out independent research and completed four internships."
+    },
+    {
+      "q": "How can I contact Ashmit Agrawal?",
+      "a": "Email ashmit@ashmitagrawal.com or message him on LinkedIn or Instagram. He is open to business development, product and leadership opportunities."
+    }
+  ],
+  "contact": {
+    "line1": "You found",
+    "line2": "me.",
+    "sub": "Open to business development, product roles and anything ambitious. If you are building something that deserves to be found, let's talk.",
+    "badge": "DROP A PIN ✦ SAY HELLO ✦ "
+  },
+  "hints": {
+    "story": "Keep scrolling",
+    "demo": "Scroll down to play the demo",
+    "work": "Scroll down · the cards move sideways",
+    "record": "Scroll down · the road moves sideways"
+  }
+}
