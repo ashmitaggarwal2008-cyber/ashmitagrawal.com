@@ -74,10 +74,17 @@ const jsonld = {
       "jobTitle": "Founder",
       "description": "Ashmit Agrawal is an entrepreneur and product builder based in Delhi, India, and the founder of Findable (findable.in), a B2B SaaS platform that helps local businesses collect genuine Google reviews.",
       "disambiguatingDescription": "Founder of Findable (findable.in), based in New Delhi, India",
-      "worksFor": {
-        "@id": "https://findable.in/#organization"
-      },
-      "alumniOf": {
+      "worksFor": [
+        {
+          "@id": "https://www.findable.in/#organization"
+        },
+        {
+          "@type": "Organization",
+          "name": "Divergent Classes",
+          "url": "https://www.divergentclasses.com"
+        }
+      ],
+      "affiliation": {
         "@type": "CollegeOrUniversity",
         "name": "Sri Aurobindo College, University of Delhi"
       },
@@ -100,14 +107,15 @@ const jsonld = {
         "https://www.producthunt.com/@ashmit_agrawal",
         "https://peerlist.io/ashmitagrawal",
         "https://www.linkedin.com/in/ashmit1807/",
-        "https://www.instagram.com/ashmit_agrawal_18"
+        "https://www.instagram.com/ashmit_agrawal_18",
+        "https://github.com/ashmitaggarwal2008-cyber"
       ]
     },
     {
       "@type": "Organization",
-      "@id": "https://findable.in/#organization",
+      "@id": "https://www.findable.in/#organization",
       "name": "Findable",
-      "url": "https://findable.in",
+      "url": "https://www.findable.in",
       "founder": {
         "@id": "https://ashmitagrawal.com/#person"
       }
@@ -120,7 +128,7 @@ const jsonld = {
   const g = jsonld['@graph'], person = g.find((n) => n['@type'] === 'Person'), org = g.find((n) => n['@type'] === 'Organization'), page = g.find((n) => n['@type'] === 'ProfilePage');
   const base = person.url, personId = person['@id'];
   Object.assign(person, { givenName: s.firstName, familyName: s.lastName, email: `mailto:${s.email}`, ...(s.alternateNames?.length ? { alternateName: s.alternateNames } : {}) });
-  person.knowsAbout = [...new Set([...person.knowsAbout, ...(s.knowsAbout || [])])];
+  { const seen = new Set(); person.knowsAbout = [...person.knowsAbout, ...(s.knowsAbout || [])].filter((k) => !seen.has(k.toLowerCase()) && seen.add(k.toLowerCase())); }
   { const seen = new Set(person.sameAs.map((u) => u.replace(/\/$/, ''))); person.sameAs.push(...c.socials.map((x) => x.url).filter((u) => !seen.has(u.replace(/\/$/, '')))); }
   if (s.companyLogo) org.logo = `${base}/${s.companyLogo}`;
   if (s.companySameAs?.length) org.sameAs = s.companySameAs;
